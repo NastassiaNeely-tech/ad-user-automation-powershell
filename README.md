@@ -14,7 +14,7 @@ This lab demonstrates how to automate user creation in Active Directory using a 
 ---
 
 ## 🎥 Video Walkthrough
-[Click here to watch the Loom walkthrough](https://www.loom.com/share/2b5602a9448541e092039a6a9e9ed5fa)
+[Click here to watch the Loom walkthrough] https://www.loom.com/share/2b5602a9448541e092039a6a9e9ed5fa
 
 ---
 
@@ -37,7 +37,8 @@ This lab demonstrates how to automate user creation in Active Directory using a 
 ## 📸 Key Visual Highlights
 
 ### 1. Creating Scripts Folder in C Drive
-![Scripts Folder](images/scripts-folder.png)
+<img width="1855" height="995" alt="Screenshot 2026-04-01 130657" src="https://github.com/user-attachments/assets/7c431a1e-c67b-4dd9-8baa-7c9dd779cd0e" />
+
 
 ### 2. PowerShell Script Content
 
@@ -68,16 +69,25 @@ Write-Host "User '$username' was created successfully."
 ---
 
 ### 3. Creating PowerShell Script File
-![Create Script](images/create-script.png)
+<img width="1901" height="998" alt="Screenshot 2026-04-01 130758" src="https://github.com/user-attachments/assets/414a9537-617f-4dad-a643-c708c8fc8aa2" />
 
 ### 4. Running PowerShell as Administrator
-![PowerShell Admin](images/powershell-admin.png)
+<img width="1895" height="984" alt="Screenshot 2026-04-01 131004" src="https://github.com/user-attachments/assets/da2fe5dc-1c47-46af-9e0c-8a0132733314" />
 
 ### 5. Script Execution Success Message
-![Script Success](images/script-success.png)
+<img width="1898" height="994" alt="Screenshot 2026-04-01 131059" src="https://github.com/user-attachments/assets/b34b67a2-4579-47cd-be53-59e07b13f70d" />
 
 ### 6. User Verified in Active Directory
-![User in AD](images/user-ad.png)
+<img width="1890" height="985" alt="Screenshot 2026-04-01 131143" src="https://github.com/user-attachments/assets/c0959d26-a34b-4498-accf-2feef2fcffe4" />
+
+### 7. Editing Script to Create a Different User
+<img width="1909" height="1000" alt="Screenshot 2026-04-01 131230" src="https://github.com/user-attachments/assets/40d10edd-30f8-42d1-ba57-6470bbe7eff1" />
+
+### 8. Additional User Verified in Active Directory
+<img width="1899" height="980" alt="Screenshot 2026-04-01 131317" src="https://github.com/user-attachments/assets/eb0feb2e-9194-440c-9c09-60c12faf6bf9" />
+
+
+
 
 ---
 
@@ -90,10 +100,10 @@ Write-Host "User '$username' was created successfully."
 
 ### 2. Create Scripts Folder
 - Right-click → **New Folder**
-- Name it: **scripts**
+- Name it: **scripts** (for example)
 - Open the folder
 - Right-click → **New → Text Document**
-- Name it: **create AD user**
+- Name it: **create AD user** (for example)
 
 ### 3. Create PowerShell Script
 - Open the text document
@@ -108,7 +118,7 @@ Write-Host "User '$username' was created successfully."
 > - Username  
 
 ### 4. Verify Domain Name
-- Confirm the domain in the script: **ADLab.local**
+- Confirm the domain in the script: in this lab it is called **ADLab.local** 
 
 ### 5. Open Active Directory
 - Launch **Active Directory Users and Computers**
@@ -165,7 +175,3 @@ Write-Host "User '$username' was created successfully."
 
 ## 🚀 Outcome
 Successfully automated Active Directory user creation using PowerShell, demonstrating scripting, automation, and scalable identity management practices.
-
----
-
-## 📁 Project Structure
