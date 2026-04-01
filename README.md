@@ -40,12 +40,20 @@ This lab demonstrates how to automate user creation in Active Directory using a 
 ![Scripts Folder](images/scripts-folder.png)
 
 ### 2. PowerShell Script Content
+## 💻 PowerShell Script
+
+```powershell
+# Variables
 $firstname = "Jane"
 $lastname = "Doe"
 $username = "jdoe"
 $password = "P@ssword1234!"
 $domainName = "ADlab.local"
+
+# Convert password to secure string
 $securePassword = ConvertTo-SecureString $password -AsPlainText -Force
+
+# Create new Active Directory user
 New-ADUser -Name "$firstname $lastname" `
            -GivenName $firstname `
            -Surname $lastname `
@@ -53,6 +61,8 @@ New-ADUser -Name "$firstname $lastname" `
            -UserPrincipalName "$username@$domainName" `
            -AccountPassword $securePassword `
            -Enabled $true
+
+# Confirmation message
 Write-Host "User '$username' was created successfully."
 
 
