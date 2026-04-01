@@ -40,7 +40,6 @@ This lab demonstrates how to automate user creation in Active Directory using a 
 ![Scripts Folder](images/scripts-folder.png)
 
 ### 2. PowerShell Script Content
-## 💻 PowerShell Script
 
 ```powershell
 # Variables
@@ -64,7 +63,9 @@ New-ADUser -Name "$firstname $lastname" `
 
 # Confirmation message
 Write-Host "User '$username' was created successfully."
+```
 
+---
 
 ### 3. Creating PowerShell Script File
 ![Create Script](images/create-script.png)
@@ -77,8 +78,6 @@ Write-Host "User '$username' was created successfully."
 
 ### 6. User Verified in Active Directory
 ![User in AD](images/user-ad.png)
-
-
 
 ---
 
